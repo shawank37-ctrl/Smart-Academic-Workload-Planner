@@ -1,0 +1,7 @@
+streamlit>=1.36.0
+pandas
+PyJWT
+python-dotenv
+Werkzeug>=3.0
+pytest
+pytest-cov
